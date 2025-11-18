@@ -1,0 +1,87 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f4f4;
+    padding: 40px;
+    text-align: center;
+}
+
+.contenedor {
+    background: white;
+    padding: 25px;
+    width: 300px;
+    margin: auto;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.2);
+}
+
+label {
+    font-weight: bold;
+    display: block;
+    margin-top: 10px;
+    text-align: left;
+}
+
+input, select {
+    width: 100%;
+    padding: 8px;
+    margin-top: 5px;
+    margin-bottom: 10px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    box-sizing: border-box;
+}
+
+button {
+    width: 100%;
+    padding: 10px;
+    background: #4CAF50;
+    border: none;
+    color: white;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-top: 10px;
+    font-size: 16px;
+}
+
+button:hover {
+    background: #45a049;
+}
+
+.error {
+    color: red;
+    font-size: 15px;
+    margin-top: 10px;
+    background: #ffe6e6;
+    padding: 10px;
+    border-radius: 5px;
+    border: 1px solid red;
+}
+
+.resultado-final {
+    font-size: 24px;
+    font-weight: bold;
+    color: #4CAF50;
+    margin: 10px 0;
+}
+
+a {
+    text-decoration: none;
+    display: block;
+}
+
+.resultado-container {
+    background: #e8f5e8;
+    border: 2px solid #4CAF50;
+    padding: 20px;
+    margin-top: 20px;
+    border-radius: 10px;
+}
+
+.volver-btn {
+    background: #2196F3;
+    margin-top: 20px;
+}
+
+.volver-btn:hover {
+    background: #1976D2;
+}

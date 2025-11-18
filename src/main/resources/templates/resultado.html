@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="es" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Resultado - Calculadora</title>
+    <link rel="stylesheet" th:href="@{/css/calculadora.css}">
+</head>
+<body>
+
+<h1>Resultado de la Calculadora</h1>
+
+<div class="contenedor">
+    <div class="resultado-container">
+        <h2>Operación Realizada:</h2>
+        <p><strong>Número 1:</strong> <span th:text="${num1}"></span></p>
+        <p><strong>Número 2:</strong> <span th:text="${num2}"></span></p>
+        <p><strong>Operación:</strong> <span th:text="${operacionTexto}"></span></p>
+
+        <h2>Resultado:</h2>
+        <p class="resultado-final" th:text="${resultado}"></p>
+    </div>
+
+    <a th:href="@{/}">
+        <button class="volver-btn">Volver a la Calculadora</button>
+    </a>
+</div>
+
+</body>
+</html>
